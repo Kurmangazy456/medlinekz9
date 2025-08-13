@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medline KZ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Medline KZ</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resources.html">Medical Resources</a>
+            <a href="lessons.html">WhatsApp & Lessons</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="medical.jpg" alt="Medical Image">
+            <h2>Your trusted source for medical knowledge</h2>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Medline KZ</p>
+    </footer>
+</body>
+</html>

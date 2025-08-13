@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons - Medline KZ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Medline KZ</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resources.html">Medical Resources</a>
+            <a href="lessons.html">WhatsApp & Lessons</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>WhatsApp Group</h2>
+        <p>Join our medical discussion group: <strong>+7 771 315 5156</strong></p>
+
+        <h2>Lessons List</h2>
+        <ul>
+            <li>First Aid Basics</li>
+            <li>Advanced Life Support</li>
+            <li>Medical Ethics</li>
+            <li>Pharmacology</li>
+            <li>Public Health</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Medline KZ</p>
+    </footer>
+</body>
+</html>

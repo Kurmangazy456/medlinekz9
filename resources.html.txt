@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Resources - Medline KZ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Medline KZ</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resources.html">Medical Resources</a>
+            <a href="lessons.html">WhatsApp & Lessons</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Medical Books</h2>
+        <p>Collection of essential medical books for students and professionals.</p>
+
+        <h2>Emergency Guidelines</h2>
+        <p>Step-by-step emergency medical assistance protocols.</p>
+
+        <h2>List of Verified Websites</h2>
+        <ul>
+            <li><a href="https://www.who.int/">World Health Organization</a></li>
+            <li><a href="https://www.cdc.gov/">CDC</a></li>
+            <li><a href="https://www.nih.gov/">NIH</a></li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Medline KZ</p>
+    </footer>
+</body>
+</html>

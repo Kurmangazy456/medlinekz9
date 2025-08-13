@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Medline KZ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Medline KZ</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resources.html">Medical Resources</a>
+            <a href="lessons.html">WhatsApp & Lessons</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contact Us</h2>
+        <p>Email: info@medlinekz.com</p>
+        <p>Phone: +7 771 315 5156</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Medline KZ</p>
+    </footer>
+</body>
+</html>
